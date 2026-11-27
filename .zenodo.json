@@ -1,0 +1,39 @@
+{
+  "title": "tanh Y · tanh Z never stochastically dominates tanh X: a complete negative answer to MathOverflow 505921 (with a Lean 4 proof)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Kao, Ming-Chih",
+      "affiliation": "Stanford University"
+    }
+  ],
+  "description": "MathOverflow 505921 asks: for independent Gaussians X, Y, Z with mean = variance (parameters g_X, g_Y, g_Z > 0), given g_Y, g_Z, is there g_X with tanh Y tanh Z stochastically dominating tanh X (F_U >= F_V on (-1, 1), U = tanh X, V = tanh Y tanh Z)? The answer is no, for every g_X, g_Y, g_Z > 0, and the reverse dominance fails too. Both laws satisfy the standard symmetry (consistency) condition of belief-propagation LLR densities (Richardson-Urbanke, Modern Coding Theory, Ch. 4: Def. 4.11, Ex. 4.25, Thm 4.30 in the authors' 2007 draft numbering); since E e^{-L} = 1 for every consistent law, two consistent laws ordered in the usual stochastic order are equal; and the two laws differ near 0 (P(|tanh X| <= eps) <= C eps, while P(|tanh Y tanh Z| <= eps) >= c eps log(1/eps), an elementary bound). The same argument also rules out the increasing concave order (proved on paper, not formalized). The standard ingredients are credited; the contribution is the complete negative answer, not a new technique. The proof is machine-checked in Lean 4 / Mathlib (Lean v4.36.0), with axioms propext, Classical.choice and Quot.sound only, plus an independent restatement of the question with explicit Gaussian densities and CDFs. The text and code were written by Claude Code agents directed by the author, who is responsible for the work.",
+  "license": "Apache-2.0",
+  "keywords": [
+    "stochastic dominance",
+    "stochastic order",
+    "belief propagation",
+    "LLR symmetry",
+    "Gaussian approximation",
+    "Lean 4",
+    "MathOverflow"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathoverflow.net/questions/505921",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1017/CBO9780511791338",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/978-0-387-34675-5",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

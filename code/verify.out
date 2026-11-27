@@ -1,0 +1,31 @@
+gY=1.0000 gZ=1.0000: every gx in [1e-3,1e2] (61 pts) has t with F_U<F_V; least-violated gx=0.3831: min_t(F_U-F_V)=-7.578e-04 at t=-0.905, MC z=-24.9
+   a=0.0: P(L>a)=0.73281  E[e^-L 1(L<-a)]=0.73385
+   a=0.5: P(L>a)=0.56945  E[e^-L 1(L<-a)]=0.57028
+   a=2.0: P(L>a)=0.19919  E[e^-L 1(L<-a)]=0.19903
+   small ball eps=0.01: P(|V|<=eps)/eps=1.934  (eps log(1/eps) growth)
+   small ball eps=0.001: P(|V|<=eps)/eps=2.470  (eps log(1/eps) growth)
+gY=0.6931 gZ=0.6931: every gx in [1e-3,1e2] (61 pts) has t with F_U<F_V; least-violated gx=0.2154: min_t(F_U-F_V)=-2.417e-03 at t=-0.635, MC z=-22.1
+   a=0.0: P(L>a)=0.67736  E[e^-L 1(L<-a)]=0.67500
+   a=0.5: P(L>a)=0.44497  E[e^-L 1(L<-a)]=0.44318
+   a=2.0: P(L>a)=0.08071  E[e^-L 1(L<-a)]=0.07920
+   small ball eps=0.01: P(|V|<=eps)/eps=3.171  (eps log(1/eps) growth)
+   small ball eps=0.001: P(|V|<=eps)/eps=4.261  (eps log(1/eps) growth)
+gY=0.3000 gZ=2.0000: every gx in [1e-3,1e2] (61 pts) has t with F_U<F_V; least-violated gx=0.2154: min_t(F_U-F_V)=-3.402e-03 at t=0.000, MC z=-10.0
+   a=0.0: P(L>a)=0.67555  E[e^-L 1(L<-a)]=0.67534
+   a=0.5: P(L>a)=0.45139  E[e^-L 1(L<-a)]=0.45114
+   a=2.0: P(L>a)=0.05907  E[e^-L 1(L<-a)]=0.05943
+   small ball eps=0.01: P(|V|<=eps)/eps=2.487  (eps log(1/eps) growth)
+   small ball eps=0.001: P(|V|<=eps)/eps=3.071  (eps log(1/eps) growth)
+gY=4.0000 gZ=4.0000: every gx in [1e-3,1e2] (61 pts) has t with F_U<F_V; least-violated gx=2.61: min_t(F_U-F_V)=-4.500e-05 at t=1.000, MC z=-3.9
+   a=0.0: P(L>a)=0.95555  E[e^-L 1(L<-a)]=0.90059
+   a=0.5: P(L>a)=0.93966  E[e^-L 1(L<-a)]=0.88477
+   a=2.0: P(L>a)=0.86769  E[e^-L 1(L<-a)]=0.81319
+   small ball eps=0.01: P(|V|<=eps)/eps=0.123  (eps log(1/eps) growth)
+   small ball eps=0.001: P(|V|<=eps)/eps=0.130  (eps log(1/eps) growth)
+gY=0.0500 gZ=0.0500: every gx in [1e-3,1e2] (61 pts) has t with F_U<F_V; least-violated gx=0.001: min_t(F_U-F_V)=-2.873e-12 at t=-0.635, MC z=nan
+   a=0.0: P(L>a)=0.51576  E[e^-L 1(L<-a)]=0.51549
+   a=0.5: P(L>a)=0.00066  E[e^-L 1(L<-a)]=0.00066
+   a=2.0: P(L>a)=0.00000  E[e^-L 1(L<-a)]=0.00000
+   small ball eps=0.01: P(|V|<=eps)/eps=34.162  (eps log(1/eps) growth)
+   small ball eps=0.001: P(|V|<=eps)/eps=62.122  (eps log(1/eps) growth)
+all assertions passed (every case has a grid point with F_U(t) < F_V(t))

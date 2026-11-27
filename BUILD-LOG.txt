@@ -1,0 +1,28 @@
+Build log: Lean v4.36.0 / Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842, clean build of this package's two modules (Mathlib already compiled), 2026-11-27T15:34Z.
+Unedited lake output. The two warning lines (and the ⚠ marks) are Lake's notice that Mathlib supports the new
+module system and that MO505921.lean does not start with `module`; they are not proof warnings.
+
+$ lake build
+⚠ [18250/18255] Built MO505921 (7.2s)
+warning: MO505921.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: MO505921.lean:540:0: 'MO505921.mo505921' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MO505921.lean:541:0: 'MO505921.mo505921_iIndep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MO505921.lean:542:0: 'MO505921.no_gX' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18251/18255] Ran MO505921:irArts
+warning: MO505921.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [18253/18255] Built Check (6.3s)
+info: Check.lean:194:0: 'MO505921Check.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:195:0: 'MO505921Check.question_answer_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:196:0: 'MO505921Check.question_answer_no'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:197:0: 'MO505921.mo505921' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:198:0: 'MO505921.mo505921_iIndep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:199:0: 'MO505921.no_gX' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18255 jobs).
+
+$ grep -nwE "sorry|admit|axiom|native_decide|implemented_by|extern|unsafe|partial" MO505921.lean Check.lean
+(no matches)
+
+$ wc -l MO505921.lean Check.lean
+     542 MO505921.lean
+     199 Check.lean
+     741 total

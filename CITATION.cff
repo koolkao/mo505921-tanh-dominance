@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this result, please cite it as below."
+title: "tanh Y · tanh Z never stochastically dominates tanh X: a complete negative answer to MathOverflow 505921 (with a Lean 4 proof)"
+authors:
+  - family-names: Kao
+    given-names: Ming-Chih
+    affiliation: Stanford University
+type: software
+version: 1.0.0
+date-released: 2026-11-27
+license: Apache-2.0
+repository-code: "https://github.com/koolkao/mo505921-tanh-dominance"
+keywords: [stochastic dominance, stochastic order, belief propagation, LLR symmetry, Gaussian approximation, Lean 4, MathOverflow]
+references:
+  - type: generic
+    title: "Stochastic dominance tanh Y tanh Z ⪰ tanh X (MathOverflow question 505921)"
+    authors: [{name: tituf}]
+    url: "https://mathoverflow.net/questions/505921"
+  - type: book
+    title: "Modern Coding Theory"
+    authors: [{family-names: Richardson, given-names: Tom}, {family-names: Urbanke, given-names: Rüdiger}]
+    publisher: {name: Cambridge University Press}
+    year: 2008
+    doi: 10.1017/CBO9780511791338
+  - type: book
+    title: "Stochastic Orders"
+    authors: [{family-names: Shaked, given-names: Moshe}, {family-names: Shanthikumar, given-names: J. George}]
+    publisher: {name: Springer}
+    year: 2007
+    doi: 10.1007/978-0-387-34675-5
