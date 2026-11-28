@@ -105,7 +105,7 @@ Remark 1). We do not claim a new technique.
 
 ## 6. Authorship, AI disclosure, license
 
-- Ming-Chih Kao (Stanford University, GitHub @koolkao).
+- Ming-Chih Kao (GitHub @koolkao).
 - The proof, the Lean code and this text were written by Claude Code agents (Anthropic) directed by the owner.
   They were checked by independent automated referee reviews (Astra 6.2 and Gemini 4 Neon) before publication.
 - The owner reviewed the work and is responsible for it.

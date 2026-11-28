@@ -4,7 +4,7 @@ title: "tanh Y · tanh Z never stochastically dominates tanh X: a complete negat
 authors:
   - family-names: Kao
     given-names: Ming-Chih
-    affiliation: Stanford University
+    orcid: "https://orcid.org/0000-0001-7274-9430"
 type: software
 version: 1.0.0
 date-released: 2026-11-27
